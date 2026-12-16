@@ -1,6 +1,13 @@
 {
-"atualizado": "2026-12-15",
+"atualizado": "2026-12-16",
 "itens": [
+{
+"t": "Bamaq Mercedes-Benz apresenta quatro lançamentos de luxo e eletrificados em Belo Horizonte",
+"f": "Brasil Inovador",
+"d": "2026-12-15",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQekdJLURBZnk0YS1kM1R4QkkyX3FPbEpDeGxWazRxVkg5LUZtbGpneVQ1SjdSaWRid0VSVFE3aWVQVlQ3SnZoN19vZE5ObURWOWpTWkJUREFuZWF5UzJScnc2OUhoM3NtQXdBeGFHZmJZQ0ZDQjhoSFdJaGNJOG9qbGpHR3VQd2d6M0FzM1NGb0NSSkFfcjY2RklLTnNrS0xLTWMyNEZiclVCYnItbUZCaC1IQkt2Sk9oOEZZM013?oc=5",
+"l": true
+},
 {
 "t": "R$ 1 bilhão da Mega da Virada compraria 977 imóveis em BH; no Mangabeiras, seriam 270",
 "f": "Espaço do Povo",
@@ -37,6 +44,13 @@
 "l": false
 },
 {
+"t": "O apresentador e empresário Rodrigo Faro esteve em Lagoa Santa nesta terça-feira (1) para participar da apresentação da segunda e última fase do Live On Studios, empreendimento imobiliário da RHLA que leva a assinatura da Faro Imobiliário. Realizado",
+"f": "Instagram",
+"d": "2026-12-01",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZN1pLOWo0R3dkeXpyTGdrTDByY1dvTDZQWU83M0U5TXo5YlhYcDlzaWRZQlFQNnlmWExNaGxTRy11SV9EVjExRDVvNGszbVg1clVPNnRn?oc=5",
+"l": true
+},
+{
 "t": "Belo Horizonte aprova recurso relacionado a projeto de duas mil moradias para famílias atingidas pelas obras do Anel Rodoviário e da BR-381",
 "f": "Diário do Transporte",
 "d": "2026-12-01",
@@ -44,17 +58,17 @@
 "l": false
 },
 {
+"t": "VÍDEO: Apresentador Rodrigo Faro visita Lagoa Santa para lançamento de novo bairro imobiliário",
+"f": "Por Dentro de Tudo",
+"d": "2026-12-01",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeTFwR3E4cjN6UDNqUEh2T1BtUTg3LW5nc19meTY5UUMxSS1YcFlrYWptX044U0tMdVJkQTRXU0ZrRDJBN3JPNnRySlJxSFoxYU90NGUyT3dFQ2pWSFBLYVZDMXgwU0k4QmVPaTROVkVsZURlU3UwTlc2X0tJUnY3bkEtTkFIdDJqckZYem5iZ3dLZHNfd05HdEJlY3lxaGtJaDMtaDctMVotd0pUWXdDNmFwbmkxYlRMU0k4dkZURjdhWlU?oc=5",
+"l": true
+},
+{
 "t": "Nem Lourdes, nem Santo Antônio: descubra o bairro de BH que lidera as vendas de apartamentos",
 "f": "Rádio CDL FM",
 "d": "2026-11-30",
 "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbUpsOHlUWXBnTXR1MGZ0UU04eF83US1CdkJBMnE5ZE5vVWFJWmlmY0Y0b2toLU1JREVEZ082U294OWZUZWtpTy1SWVk1ZmxGb1RzNkgtd01fYVI5RU14TllQbGROa253UlZHSU9fMkxrZVJweVJmc05EVWF2a1RvcElXajJ6b0owX0M1dEp5SFRYUmFPV2pVOWdlMEZRTEpKM2x4dVBvSGI1QzZCNU5DaTZn?oc=5",
-"l": false
-},
-{
-"t": "Parque Linear pode impulsionar valorização imobiliária entre a capital e Nova Lima",
-"f": "Cidade Conecta",
-"d": "2026-11-27",
-"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbmhZMFN6LUJLNDJuWUU4cWxFTEZWSHRBS3F5MzJXMHBfcXNfUzc0dENaTFZmWXRWUVN3Tl85eTRtNTJqSjVDaTZWUVczalNuSk5TTDFJVDNJWWFyY2F2aWlyUmZIWUZyS2diZzcyZXhMN0liNTZfazlZUWxZRTNEMy1Md1dUSGRkOV8zMUNqcUFQS3BrblZMUHRadGgyRFhhMFQ3R3VIVEtNcllpTmN1Z3V4aVpUY3BsNVpVVTZadkVfYmJLblE?oc=5",
 "l": false
 },
 {
@@ -79,31 +93,17 @@
 "l": false
 },
 {
+"t": "Aluguel acima da inflação estimula crescimento de fintech de BH, que prevê R$ 300 milhões em crédito este ano",
+"f": "Diário do Comércio",
+"d": "2026-11-24",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd0lFbWtOM19US2FVSWI5ZTZMRHdNN2ZkbXZFNjFpNDNacG9pNGdGa3U0Qmd6TzVVUWFOZWltRVYtTVVtakxkSlpJUDFadVJfckk3Sy0wUkcxSEttVzFydVJic0x1MXZqMV9xUG1zdXpza0NDYTFCb2VkVUZhTlZEMHBsbw?oc=5",
+"l": false
+},
+{
 "t": "Metro quadrado de apartamentos em BH sobe 12,4% em 2026 e chega a R$ 10,5 mil",
 "f": "Por Dentro de Tudo",
 "d": "2026-11-20",
 "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2hYYmttQkJBU2FiTkpVcHFlTEs4OWZ1YUJPamF2RnFocndLT1hfcU9wc0xUMVJEam9EQzBpRDhyWnhTTEFVRWJ3ZmZMTWxxQ2xEN1ZDV3FEVUx5WG1DazFRcUM5Tmk0UXc3N09rV0RvT1dBVWpTWUJaakR5aVJWYUQxcmhVQ1FjYTJnd2pRekI0MVB3eVViZkdvUzhFYWtfcXlIQjNNZGY?oc=5",
-"l": false
-},
-{
-"t": "Metro quadrado de apartamentos em BH sobe 12,4% em 2026; veja bairros mais caros e mais baratos",
-"f": "G1",
-"d": "2026-11-19",
-"u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbUxockdPZmp0ZFIwd3JKYUFTRExTUGgxQ3Z3MFlwUHVZYV8zRzB3YzNaUXJna0JmMGtQcWprLU85dGhIZWFlNkhPUWxzVFVvUzlXcXFJZjBFS3lGRjkwOUdFSWwtekl0UU5kUEh5MUwydmw4NWwwZVhjTlJDY1p1RnBXY3lNTDhHX2pFclhRRjI3Sm1ZMzdGWE8zaXM3djhlSGZWSG02RjVRYWVsRFZud1RHSkhJZ0dtYjRiTWxwWjB5ZzEybS1RSDFaNnM2dTk2aFlfMkVpNXVXalpTenZodUVja0Z0dU5rT1Brc3Z5ODF4alnSAYICQVVfeXFMUDBQS2NZLUJkLUh1QmYyTl9FZDNxaVF2TG9OQXRnQWY4bnRpWW1mWnQwMUwtb3c4TjJOUGhMZHR3a0hHdFNOQmozQ2hmMS15R0tPcEFjdDNlc2ptMTNXOXQ4VGRfYlFMdE9lSE5FRlM0ekZEb0VRZzVoTU45eUFqUHEtbS1pNWZlVm4zS0NydVRuNnl0MThaT1ZJRmhsNEdDYnFzU2VJa3cyRmxTcHJzeDBHMjA5blozaWduYmxUWmY4LXVsVm9Uc2lGR1pORTJfQjNKTWplSHdaRC1aa0JrWGJJNXZGWmNwNlFfejJ2elFEdjkwdjMwS0FCMTNmcEFkYTlR?oc=5",
-"l": false
-},
-{
-"t": "Belo Horizonte tem queda nas vendas de imóveis em 2026",
-"f": "n3news.com.br",
-"d": "2026-11-19",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbFhaSUJPdkkzbHNJLUVvQTNJeFI5MkY5Z0dlZUhpenhDQkQtQ1VfNE5NR0xDSmZFcnhpczNXX3pQTk9QNjZRTE9pM2x6SElPOFFLNEtYQXdobmJ6ZXJMNUxEU19tNkJHbGMwdVVSWU9RVTE4RHZEeDQydHU2VFVxTHJqSDZ3bHczTlNEWU11QlljUQ?oc=5",
-"l": false
-},
-{
-"t": "Quanto tempo leva para alugar ou vender imóvel em SP, RJ e BH?",
-"f": "Valor Investe",
-"d": "2026-11-19",
-"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZHprMnJjamtEWUlQbnlhX05nQkdNaTE2VUdYSEtKcW1BelBMcVpnNEpGZjZDNEQzclJuQnBLSmNhVDBYRjZVWWltd1RHcTZ1cmh3Z3V0SnJwY3RSNl9jQjkyVHdjU1c5ektkZlJpSW9YRXIxOTRDUTg4Q3FCSlFjSDAtNmpnX1F3M0xNeEhPUjVrWUtwVE5MT25LSzd2U21lSWs0SnlGd1AwcU1VbF84U1ZWZzAzREUzRzZkLW5vTUhILWRaQTlNN2UtY2J6Z9IB3AFBVV95cUxNc2htbVVNczZHWlB4dzllZU5kb0daXzczak9lVm40SGFNX3Bvb3Vsb2x6ZjhLS3ZBZUtmeDZxeUQ5OTdqcWRCMmxqS3FvcmxoTFRMSHRXVFU2c2szbWZOWmlZWmlaUy1YTHFRS1Rsa01iX3BWcDFYQVdSSW15QVVUaHBTaUpZM0JEWEdLcGxMaEc2dG5RcjJFMGdZYkFsRldPX3VMdHRyb0dVLXNpZnVEam1uMnp0X0lXSXFuX3AzMVlqejhEaUc0NWNldUhWS2pac21rcXB5VnpxSUVw?oc=5",
 "l": false
 }
 ]
